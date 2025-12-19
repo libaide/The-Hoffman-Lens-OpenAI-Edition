@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; font-family: 'Courier New', monospace; background: #000; color: #fff; padding: 15px; }
+    h1 { font-size: 18px; text-transform: uppercase; text-align: center; border-bottom: 2px solid #fff; padding-bottom: 10px; }
+    input { width: 100%; padding: 8px; margin-bottom: 10px; background: #222; border: 1px solid #fff; color: #fff; }
+    button { width: 100%; padding: 10px; background: #fff; color: #000; font-weight: bold; border: none; cursor: pointer; text-transform: uppercase; font-size: 16px; }
+    button:hover { background: #ccc; }
+    .status { margin-top: 10px; font-size: 12px; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>The Hoffman Lens</h1>
+  <input type="password" id="apiKey" placeholder="Enter OpenAI API Key">
+  <button id="revealBtn">PUT ON GLASSES</button>
+  <div class="status" id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
